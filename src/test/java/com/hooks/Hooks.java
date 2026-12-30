@@ -20,14 +20,14 @@ public class Hooks {
 
 	}
 
-//	@Before(order = 1)
-//	public void login() {
-//		LoginPage page = new LoginPage(DriverManager.getDriver());
-//		page.clicksignIn();
-//		page.enterUsername("admin@infoez.com");
-//		page.enterPassword("Admin@12345");
-//		page.clickLogin();
-//	}
+	@Before(order = 1)
+	public void login() {
+		LoginPage page = new LoginPage(DriverManager.getDriver());
+		page.clicksignIn();
+		page.enterUsername("admin@infoez.com");
+		page.enterPassword("Admin@12345");
+		page.clickLogin();
+	}
 
 	@After
 	public void tearDown(Scenario scenario) {

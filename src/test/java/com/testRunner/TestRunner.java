@@ -14,7 +14,7 @@ import io.cucumber.testng.CucumberOptions;
 	        "com.stepDefintion",
 	        "com.hooks"
 	    },
-	    tags="@create",
+	    tags="@admin",
 
 	    plugin = {
 	        "pretty",
